@@ -1,7 +1,5 @@
 # AvioWeave Geomath
 
-> **Working codename — not yet confirmed by Lewis.**
-
 Zero-dependency spherical geometry helpers: angular distance between two
 points on a sphere, great-circle surface point/coordinate conversions,
 local tangent-frame construction, pole-safe up-vectors, and the small
