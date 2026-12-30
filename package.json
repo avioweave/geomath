@@ -1,0 +1,9 @@
+{
+  "name": "@avioweave/geomath",
+  "version": "0.1.0",
+  "description": "Zero-dependency spherical geometry: angular distance, great-circle surface points, local tangent frames.",
+  "type": "module",
+  "main": "src/index.ts",
+  "license": "MIT",
+  "private": false
+}
