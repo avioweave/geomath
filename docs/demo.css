@@ -1,0 +1,224 @@
+:root {
+  --bg: #010b19;
+  --panel: #071225;
+  --panel-border: #13263f;
+  --text: #dce8f5;
+  --text-dim: #7d93ab;
+  --cyan: #00f2f2;
+  --blue: #008fff;
+  --white: #ffffff;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+  min-height: 100vh;
+}
+
+header {
+  padding: 1.25rem 1.5rem 0.5rem;
+  border-bottom: 1px solid var(--panel-border);
+}
+
+header h1 {
+  margin: 0 0 0.15rem;
+  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+header h1 img {
+  width: 28px;
+  height: 28px;
+}
+
+header p {
+  margin: 0 0 1rem;
+  color: var(--text-dim);
+  max-width: 62ch;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+header a {
+  color: var(--cyan);
+}
+
+main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(320px, 1fr);
+  gap: 1rem;
+  padding: 1rem 1.5rem 2rem;
+}
+
+@media (max-width: 900px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+}
+
+.map-wrap {
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: 10px;
+  padding: 0.75rem;
+}
+
+.map-wrap .map-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+canvas#map {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+  cursor: crosshair;
+  background: #020e1f;
+}
+
+.map-caption {
+  color: var(--text-dim);
+  font-size: 0.78rem;
+  margin-top: 0.5rem;
+  line-height: 1.4;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: 10px;
+  padding: 0.9rem 1rem 1.1rem;
+}
+
+.panel + .panel {
+  margin-top: 1rem;
+}
+
+.panel h2 {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin: 0 0 0.6rem;
+  color: var(--cyan);
+}
+
+.panel h2 small {
+  display: block;
+  text-transform: none;
+  letter-spacing: normal;
+  color: var(--text-dim);
+  font-size: 0.72rem;
+  margin-top: 0.2rem;
+}
+
+.field-row {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.field-row label {
+  width: 7.5rem;
+  font-size: 0.8rem;
+  color: var(--text-dim);
+}
+
+.field-row input[type="number"],
+.field-row input[type="range"] {
+  flex: 1;
+  min-width: 70px;
+}
+
+input[type="number"] {
+  background: #04101f;
+  border: 1px solid var(--panel-border);
+  color: var(--text);
+  border-radius: 5px;
+  padding: 0.3rem 0.45rem;
+  font-family: var(--mono);
+  font-size: 0.85rem;
+}
+
+input[type="range"] {
+  accent-color: var(--blue);
+}
+
+button {
+  background: #04101f;
+  border: 1px solid var(--panel-border);
+  color: var(--text);
+  border-radius: 6px;
+  padding: 0.35rem 0.7rem;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+button.active {
+  border-color: var(--cyan);
+  color: var(--cyan);
+  box-shadow: 0 0 0 1px var(--cyan) inset;
+}
+
+button:hover {
+  border-color: var(--blue);
+}
+
+.readout {
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.readout .dim {
+  color: var(--text-dim);
+}
+
+.readout .cyan {
+  color: var(--cyan);
+}
+
+.readout .blue {
+  color: var(--blue);
+}
+
+.swatch {
+  display: inline-block;
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 2px;
+  margin-right: 0.35rem;
+}
+
+footer {
+  padding: 1rem 1.5rem 2rem;
+  color: var(--text-dim);
+  font-size: 0.8rem;
+  border-top: 1px solid var(--panel-border);
+}
+
+footer a {
+  color: var(--blue);
+}
+
+code {
+  font-family: var(--mono);
+  color: var(--cyan);
+  background: rgba(0, 242, 242, 0.08);
+  padding: 0.05rem 0.3rem;
+  border-radius: 4px;
+}
