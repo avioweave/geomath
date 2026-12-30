@@ -1,5 +1,8 @@
 # AvioWeave Geomath
 
+<img src="icon.svg" width="72" height="72" alt="icon" align="right">
+
+
 Zero-dependency spherical geometry helpers: angular distance between two
 points on a sphere, great-circle surface point/coordinate conversions,
 local tangent-frame construction, pole-safe up-vectors, and the small
