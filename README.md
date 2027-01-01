@@ -33,11 +33,15 @@ or cross-checking terrain's Python-side geodesy from the client).
 
 ## Open questions
 
-- No current AvioWeave repo has an immediate consumer for this. It may be
-  more honest to hold this as a documented candidate (this repo) than to
-  wire it into anything until a real need shows up — flagging for Lewis
-  rather than guessing at integration.
 - Final name: `geomath` is a placeholder.
+
+## Consumers
+
+- [`avioweave/autopilot`](https://github.com/avioweave/autopilot) — `TrafficManager.checkLateralSeparation()`
+  uses `getSphericalAngularDistance` for real lateral/vertical 3D conflict detection between AI
+  aircraft, closing a gap its own audit had explicitly flagged as blocked on this library existing.
+  See `avioweave/autopilot`'s `AUDIT.md` for the full writeup. (2027-01-01 cross-audit — previously
+  this repo had zero consumers anywhere in the org, see `AUDIT.md` here.)
 
 ## License
 

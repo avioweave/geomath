@@ -2,8 +2,25 @@
   "name": "@avioweave/geomath",
   "version": "0.1.0",
   "description": "Zero-dependency spherical geometry: angular distance, great-circle surface points, local tangent frames.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/avioweave/geomath.git"
+  },
+  "homepage": "https://github.com/avioweave/geomath",
+  "bugs": {
+    "url": "https://github.com/avioweave/geomath/issues"
+  },
   "type": "module",
   "main": "src/index.ts",
-  "license": "MIT",
-  "private": false
+  "private": false,
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.10"
+  }
 }
